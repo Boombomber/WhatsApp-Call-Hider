@@ -1,10 +1,11 @@
 # 👻 WhatsApp Call Hider (WhatsApp Ghost)
 
-![Platform](https://shields.io)
-![Made with](https://shields.io)
-![Language](https://shields.io)
+**Platform:** `Windows 10 / 11` • **Built with:** `AutoHotkey v2` • **Languages:** `English` / `Deutsch`
 
-[English](#-english) | [Deutsch](#-deutsch)
+> 🌐 **Jump to:** [English](#-english) | [Deutsch](#-deutsch)
+
+---
+
 
 
 ---
