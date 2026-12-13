@@ -1,8 +1,8 @@
 # 👻 WhatsApp Call Hider (WhatsApp Ghost)
 
-![Platform](https://img.shields.io/badge/Platform-Windows_10%20%2F%2011-0078D6?logo=windows&logoColor=white)( `Windows 10 / 11`)
-![Built with](https://img.shields.io/badge/Built_with-AutoHotkey_v2-334455)(https://autohotkey.com)
-![Languages](https://img.shields.io/badge/Languages-English%20%2F%20Deutsch-2EA44F)(#-english)
+![Platform](https://img.shields.io/badge/Platform-Windows_10%20%2F%2011-0078D6?logo=windows&logoColor=white)
+![Built with](https://img.shields.io/badge/Built_with-AutoHotkey_v2-334455)
+![Languages](https://img.shields.io/badge/Languages-English%20%2F%20Deutsch-2EA44F)
 
 [🇬🇧 English](#-english) | [🇩🇪 Deutsch](#-deutsch)
 
